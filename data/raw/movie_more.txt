@@ -1,0 +1,360 @@
+Title/Description/Year/Duration/PosterURL/TrailerURl/TagName/GerneName/AgeRatingCode/DescriptionAgeRating/
+RatingTime/RatingScore/WatchDuraion/Progress/IsCompleted/Email/Password/Age/SubscriptionType/CreatedAT/AddFavouriteAt/
+DirectorName/DirectorBirthDate/DirectorNationality/DirectorAwardYear/
+MovieAwardYear/ MovieAwardName/Organization/
+ActorName/ActorBirthDate/ActorNationality/Rolename/ActorAwardyear/
+
+1. One Battle After Another: Leonardo DiCaprio, Chase Infiniti, Teyana Taylor, Sean Pen, Benicio del Toro, Regina Hall
+2. No Other Choice: Lee Byung-hun, Son Ye-jin, Park Hee-soon, Cha seung-won, Oh Dal-su, Lee Sung-min, Yeom Hye-ran
+3. Predator: Badlands: Dakota Fanning
+4. The Ugly Stepsister: Lya Myren, Thea Sofie Loch Naess, Flo Fagerli, Isac Calmroth
+5. Mickey 17: Robert Pattinson, Anamaria Vartolomei, Mark Ruffalo, Steven Yeun
+6. The Fantastic Four: First Steps: Pedro Pascal, Vanessa Kirby, Joseph Quinn, Julia Garner, Ebon Moss-Bachrach, Ralph Ineson
+7. Ne Zha II: Damien Haas, Lữ Diễm Đình, Vương Đức Thuận, Aleks Le, Hãn Mặc
+8. Demon Slayer -Kimetsu no Yaiba- The Movie: Infinity Castle: Hanae Natsuki, Kitō Akari, Matsuoka Yoshitsugu, Shimono Hiro, Hayami Saori
+9. Weapons: Julia Garner, Benedict Wong, Amy Madigan, Josh Brolin, Alden Ehrenreich
+10. Afire : Thomas Schubert, Paula Beer, Langston Uibel và Enno Trebs
+XUẤT SẮC
+11. Thunderbolts*: Florene Pugh, Lewis Pullman, David Harbour, Wyatt Russell
+12. Tử Chiến Trên Không
+13. 100 Meters: Dani Rovira, Karra Elejalde, Alexandra Jiménez, Maria de Medeiros
+14. Avatar: Fire and Ash: Zoe Saldana, Sam Worthington, Stephen Lang
+15. Lilo & Stitch: Sydney Agudong, Zach Galifianakis, Billy Magnussen, Tia Carrere, David Hekili Kenui Bell
+16. Mưa Trên Cánh Bướm
+17. Địa Đạo: Mặt Trời Trong Bóng Tối
+18. The Brutalist: Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn
+19. Yadang: The Snitch
+20. Attack on Titan: The Last Attack
+21. The Monkey: Theo James, Osgood Perkins, Tatiana Maslany, Rohan Campbell
+22. A Complete Unknown: Timothee Chalamet, Monica Barbaro, Elle Fanning, Edward Norton, Bob Dylan
+23. Quán Kỳ Nam
+24. Four Souls of Coyote
+25. Eternity: Elizabeth Olsen, Callum Turner, Miles Teller, John Early
+26. Late Shift
+27. Thám Tử Kiên: Kỳ Án Không Đầu
+28. Truy Tìm Long Diên Hương
+29. Anora: Mikey Madison, Mark Eydelshteyn, Yura Borisov, Karren Karagulian
+30. Sinners: Michael B. Jordan, Hailee Steinfeld, Miles Caton, Jack O'Connell, Wunmi Mosaku, Jayme Lawson, Omar Miller, Delroy Lindo
+PHẢI XEM
+31. Together:  Dave Franco, Alison Brie
+32. Materialists: Dakota Johnson, Pedro Pascal, Christ Evans
+33. The Last Dance 破·地獄
+34. Wake Up Dead Man: A Knives Out Mystery: Daniel Craig, Josh Brolin, Cailee Spaeny, Andrew Scott
+35. The Seed of the Sacred Fig: Soheila Golestani, Mahsa Rostami, Missagh Zareh, Niousha Akhshi
+36. Superman: David Corenswet, Rachel Brosnahan, Nicolas Hoult, Milly Alcock
+37. The Exit 8: Ninomiya Kazunari, Kochi Yamato, Asanuma Naru, Hanase Kotone, Komatsu Nana
+38. How to Train Your Dragon: Mason Thames, Nico Parker, Gerard Butler, Julian Dennison, Ruth Codd
+39. From the World of John Wick: Ballerina: Ana de Amas, Keanu Reeves, Lance Reddick, Norman Reedus
+40. Companion: 
+41. Chainsaw Man - The Movie: Reze Arc
+42. Zootopia 2
+43. Elio
+44. Lovesick
+45. Forbidden Fairytale
+46. Dan Da Dan: Evil Eye
+47. Godzilla Minus One
+48. Sentimental Value
+49. Thai Chiêu Tài
+50. Another Simple Favor
+NGON LÀNH
+51. The Ugly
+52. The Girl with the Needle
+53. Nickel Boys
+54. September 5
+55. Lobby
+56. Better Man
+57. Köln 75
+58. The Life of Chuck
+59. I'm Still Here
+60. A Different Man
+61. The Apprentice
+62. Novocaine
+63. Paddington in Peru
+64. The Siege at Thorn High
+65. Mưa Đỏ 
+66. M3GAN 2.0
+67. Bridget Jones: Mad About the Boy
+68. Night of the Zoopocalypse
+69. Your Letter
+70. Scarlet 
+71. Murder Report
+72. BOSS
+73. Buffalo Kids
+74. My Daughter Is a Zombie
+75. Black Phone 2
+76. Wicked: For Good
+77. Wall to Wall
+78. The Butterfly House
+79. A Real Pain
+80. Sirocco and the Kingdom of the Winds
+TỐT
+81. KPop Demon Hunters
+82. The Bad Guys 2
+83. Jujutsu Kaisen: Hidden Inventory / Premature Death
+84. Jujutsu Kaisen 0: The Movie
+85. Now You See Me: Now You Don't
+86. The Long Walk
+87. Mission: Impossible - The Final Reckoning 
+88. Jurassic World Rebirth
+89. Memoir of a Snail
+90. Chainsaw Man - The Compilation: Part I
+91. Chainsaw Man - The Compilation: Part II
+92. Bad Genius (2024)
+93. Firefighters
+94. Sing Sing
+95. 96 Minutes 
+96. Dark Nuns
+97. The Stone
+98. Concrete Market
+99. Die My Love
+100. 28 Years Later
+101. Drop
+102. The Housemaid
+103. The Red Envelope
+104. The Running Man
+105. The Woman in the White Car
+106. Good Boy
+107. Jumbo 
+108. Keeper 
+109. Last Song for You 久別重逢
+110. Bring Her Back 
+THÚ VỊ
+111. Trái Tim Què Quặt
+112. Vena
+113. Giants of La Mancha
+114. Clown in a Cornfield
+115. Good Fortune
+116. Nobody 2
+117. Cloud 
+118. Virus
+119. The Girl from Tomorrow 
+120. You Are the Apple of My Eye (Korea)
+121. Pretty Crazy
+122. Kaiju No.8: Mission Recon
+123. The Accountant 2
+124. Wallace & Gromit: Vengeance Most Fowl 
+125. Niko: Beyond the Northern Lights
+126. Measure In Love
+127. Maria 
+128. The Naked Gun
+129. Hi-Five
+130. Big Deal 
+131. Disney's Snow White
+132. Lembayung
+133. Nosferatu
+134. Exorcism Chronicles: The Beginning
+135. Overlord: The Sacred Kingdom
+136. Noise 
+137. Panor 
+138. Doraemon: Nobita's Art World Tales
+139. The First Ride
+140. Final Destination: Bloodlines
+141. Anaconda 
+142. Will You Marry Monk?
+143. Into the Mortal World
+144. The Day the Earth Blew Up: A Looney Tunes Movie
+145. Hitman 2
+146. Ai Thương Ai Mến
+147. Mang Mẹ Đi Bỏ 
+148. Dangerous Animals
+149. Captain America: Brave New World
+150. Into the Wonderwoods
+KHÁ
+151. Secret: Untold Melody
+152. Hello Jadoo: The Secret of Jeju Island
+153. Crayon Shin-chan: Shrouded in Mystery! The Flowers of Tenkasu Academy
+154. Jujutsu Kaisen: Execution 
+155. The Conjuring: Last Rites
+156. A Big Bold Beautiful Journey
+157. Dead Mail
+158. TRON: Ares
+159. Pabrik Gula
+160. Cải Mả
+161. Điều Ước Cuối Cùng
+162. Đợi Gì, Mơ Đi!
+163. F1®
+164. The Uniform
+165. Làm Giàu Với Ma 2: Cuộc Chiến Hột Xoàn
+166. Freakier Friday
+167. The Myth of Maracuda
+168. Pororo: Underwater Adventure
+169. Diplodocus
+170. Possession Street
+171. Missing Child Videotape
+172. The Unbreakable Boy
+173. Hello Jadoo: The Accidental Hero
+174. The Cursed: Insatiable Desires
+175. Me and Roboco the Movie
+176. Colorful Stage! The Movie: A Miku Who Can't Sing
+177. Tay Anh Giữ Một Vì Sao
+178. Death Whisperer 3
+179. Gabby's Dollhouse: The Movie
+180. Bebefinn Sing-Along Movie: Into the Pinkfong World
+181. Ninja Rantaro The Movie: Rescue The Strategist
+182. Perewangan
+183. Dollhouse 
+184. A Minecraft Movie
+185. Omniscient Reader: The Prophet
+186. Út Lan: Oán Linh Giữ Của
+187. Tha Rae: The Exorcist
+188. Halabala (Survival Cut) 
+189. The King of Kings
+190. V/H/S/Halloween
+191. Anniversary 
+192. The Amateur
+193. Peg O' My Heart
+194. Crayon Shin-chan the Movie: Super Hot! The Spicy Kasukabe Dancers 
+195. The Six Triple Eight
+196. Heart Eyes
+197. Hit N Fun
+198. Woodwalkers
+199. Attack 13
+200. Yêu Nhầm Bạn Thân
+TẠM ĐƯỢC
+201. Until Dawn
+202. I Know What You Did Last Summer
+203. Holy Night: Demon Hunters
+204. The Devil's Bride
+205. Blood Brothers: Bara Naga
+206. Kitab Sijjin & Illiyyin
+207. Love Lies
+208. Detective Conan: One-Eyed Flashback 
+209. Tom and Jerry: Forbidden Compass 
+210. Wolfoo và Cuộc Đua Tam Giới 
+211. Tafiti - Across the Desert 
+212. A Mouse Hunt for Christmas
+213. Dolphin Boy 2
+214. The Ghost Game
+215. Oshi no Ko: The Final Act
+216. Khế Ước Bán Dâu
+217. Woolina and the No Birds
+218. Extinction 
+219. Anh Trai Tôi Là Khủng Long: Tương Lai Của Quá Khứ
+220. Den of Thieves 2: Pantera
+221. Strange Frequencies: Taiwan Killer Hospital
+222. Haunted Mountains: The Yellow Taboo
+223. HIM
+224. Wolf Man
+225. Cục Vàng Của Ngoại
+226. Smurfs
+227. Rider
+228. Hoàng Tử Quỷ
+229. Dưới Đáy Hồ
+230. The SpongeBob Movie: Search for SquarePants
+GIẾT THỜI GIAN
+231. The Demon's Bride
+232. Kang Mak from Pee Mak
+233. Trạng Quỳnh Nhí: Truyền Thuyết Kim Ngưu
+234. Bẫy Tiền
+235. Emilia Pérez
+236. Ghost Train
+237. Lilim 
+238. Ha Gom: The Darkness of the Soul
+239. Nụ Hôn Bạc Tỷ
+240. Cưới Vợ Cho Cha
+241. Pui Pui Molcar the Movie: Molmax
+242. Nhà Hai Chủ
+243. Thiên Đường Máu
+244. Chị Ngã Em Nâng
+245. Lật Mặt 8: Vòng Tay Nắng
+246. Beyond the Sin
+247. Hitpig!
+248. The Snow Queen and the Princess
+249. Penjagal Iblis: Dosa Turunan
+250. Family Secrets
+251. Ultraman Arc the Movie: The Clash of Light and Evil
+252. Little Emma
+253. Mobile Suit Gundam GQuuuuuuX -Beginning-
+254. Quỷ Nhập Tràng
+255. Dế Mèn: Cuộc Phiêu Lưu Tới Xóm Lầy Lội 
+256. A Working Man
+257. It Feeds
+258. Âm Dương Lộ
+259. Them, Behind the Door
+260. Behind the Shadows
+261. Rhapsody for the Dead
+262. Mission Santa: Yoyo to the Rescue
+263. Tomb Watcher
+264. Graveyard Horror 
+265. Out of the Nest
+266. Five Nights at Freddy's 2
+267. Thế Hệ Kỳ Tích
+268. Thunderstruck Cop
+269. Moonzy: Homecoming
+270. Kayara
+271. Dark Tales Of Terror From Tokyo
+272. Phá Đám Sinh Nhật Mẹ
+273. Nak Loves Mak Sooo Much!
+274. Dominion of Darkness
+275. The Bride
+276. Waktu Maghrib 2
+277. The Big Trip 3: Race Around the World
+278. My Love Will Make You Disappear
+279. Chốt Đơn!
+280. Flight Risk
+DỞ
+281. Horror Express
+282. Haunting of Mount Gede
+283. Child of Kuntilanak
+284. Selepas Tahlil
+285. Đèn Âm Hồn
+286. Đồi Hành Xác: Tà Thuyết Đen Trở Lại
+287. Năm Mười 
+288. Bộ Tứ Báo Thủ
+289. Pulung Gantung
+290. Muay Thai Hustle
+291. Call of the Dead
+292. Bloat 
+293. Nhà Gia Tiên
+294. Last Stop: Rocafort St.
+295. My Friend Is a Murderer
+296. The Ritual
+297. Tìm Xác: Ma Không Đầu
+298. Pulau Hantu
+299. Black Cab
+300. Việt and Nam
+THẢM HỌA
+301. Muslihat
+302. Sihir Pelakor 
+303. Phòng Trọ Ma Bầu
+304. Mulu Nakru 
+305. Nhà Ma Xó 
+306. Sorop
+307. Bịt Mắt Bắt Nai
+308. Tiệm Cầm Đồ: Có Chơi Có Chịu
+Ghi chú:
+* Hầu hết những phim trong danh sách trên đều được phát hành tại Việt Nam vào năm 2025, hoặc phát hành trên các kênh streaming quốc tế vào năm 2025.
+* (Một số rất ít) phim ra mắt trong giai đoạn 2021 - 2024 cũng được đưa vào danh sách, với điều kiện nó chưa nằm trong danh sách những năm trước đó. 
+Lý do: Lịch phát hành mỗi quốc gia mỗi khác. Chuẩn mực điện ảnh trong 3-4 năm cũng không mấy khác biệt.
+* Những phim ra đời từ 2020 trở về trước sẽ được mình đưa vào danh sách Old But Gold.
+OLD BUT GOLD
+1. A Simple Favor
+2. Paddington 2
+3. Hitman: Agent Jun
+4. Spirited Away
+5. Interstellar 
+6. Bad Genius
+7. Grave of the Fireflies
+8. My Neighbor Totoro
+9. Zootopia
+10. Ringu
+11. Portrait of a Lady on Fire
+12. Whisper of the Heart
+13. Paddington
+14. Bridget Jones's Diary
+15. Ready Player One 
+16. Lupin III: The Castle of Cagliostro
+17. Now You See Me
+18. The Wind Rises
+19. Bilocation 
+20. Bridget Jones's Baby
+21. The Priests
+22. The Cat Returns 
+23. Now You See Me 2
+24. The Accountant 
+25. 28 Weeks Later
+26. Mirrors 
+27. Bridget Jones: The Edge of Reason
+28. 5 Centimeters per Second
+29. 28 Days Later
+30. The Broken
